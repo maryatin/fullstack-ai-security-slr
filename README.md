@@ -92,3 +92,9 @@ docker compose up --build
    ```bash
    curl -X POST http://localhost:8000/v1/guardrail/inspect -H "Content-Type: application/json" -d '{"user_id":"u1","tenant_id":"t1","prompt":"Email report to alice@corp.com with key sk-1234567890abcdefghij"}'
    ```
+
+### Live Guardrail Proxy Demo (Blocking OWASP LLM01 Prompt Injection)
+![AI TRiSM Guardrail Proxy Demo](docs/guardrail-demo.png)
+
+### Live Guardrail Proxy Demo
+![AI TRiSM Guardrail Proxy Demo](docs/guardrail-demo.png)
